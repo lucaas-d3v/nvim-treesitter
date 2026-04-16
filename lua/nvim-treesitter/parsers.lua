@@ -622,6 +622,14 @@ return {
     maintainers = { '@amaanq' },
     tier = 2,
   },
+  flint = {
+    install_info = {
+      revision = '4916d6592ede8c07973490d9322f187e07dfefac',
+      url = 'https://github.com/the-flint-lang/tree-sitter-flint',
+    },
+    maintainers = { '@lucaas-d3v' },
+    tier = 2,
+  },
   gap = {
     install_info = {
       revision = 'ed2480d42281586932920527823b307bc45052b8',
